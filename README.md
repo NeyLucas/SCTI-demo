@@ -52,7 +52,7 @@ O **SCTI** (Sistema de Controle da TI) é uma plataforma Full-Stack completa des
 
 ### 2. Clonar o repositório e instalar dependências
 ```bash
-git clone https://github.com/seu-usuario/SCTI-demo.git
+git clone https://github.com/neylucas/SCTI-demo.git
 cd SCTI-demo
 
 # Instala as dependências da raiz, do Backend e do Frontend
