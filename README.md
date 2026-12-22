@@ -149,12 +149,6 @@ npm run dev
 
 ---
 
-## Personalização de Identidade
-
-Após acessar o sistema como Administrador, você pode configurar o nome exibido, e-mail/telefone de suporte e fazer upload de um logotipo personalizado em **Configurações → Identidade**. Caso nenhum logotipo seja enviado, os cabeçalhos dos relatórios PDF e da interface utilizam automaticamente o ícone genérico `/sys-icon.png` do SCTI.
-
----
-
 ## Licença
 
-Distribuído sob a licença **MIT** (ou ajuste conforme desejar para o seu repositório público).
+Distribuído sob a licença **MIT**.
