@@ -6,6 +6,34 @@ O **SCTI** (Sistema de Controle da TI) é uma plataforma Full-Stack completa des
 
 ---
 
+## Screenshots
+
+### Dashboard
+![Dashboard do SCTI](docs/screenshots/01-dashboard.png)
+*Visão geral com mural de avisos, recursos úteis, recados rápidos e indicadores operacionais em tempo real.*
+
+### Inventário
+![Gestão de Inventário](docs/screenshots/02-inventario.png)
+*Controle de estoque geral por categoria com quantidades totais, disponíveis, com avaria e em uso.*
+
+### Termo de Responsabilidade (PDF)
+![Visualização do Termo de Responsabilidade em PDF](docs/screenshots/03-termo-responsabilidade.png)
+*Pré-visualização integrada do Termo de Responsabilidade gerado em PDF com código de autenticidade e checklist de acessórios.*
+
+### Cofre de Senhas
+![Multi-Cofres de Senhas](docs/screenshots/04-cofre-senhas.png)
+*Gestão de credenciais criptografadas (AES-256-CBC) organizadas em cofres setoriais e compartilhados, com senhas ocultas por padrão.*
+
+### Quadro Kanban
+![Quadro Kanban de Demandas](docs/screenshots/05-kanban.png)
+*Fluxo de demandas da equipe de TI organizado em colunas com prioridades e acompanhamento de status.*
+
+### Contratos de TI
+![Gestão de Contratos de TI](docs/screenshots/06-contratos.png)
+*Controle de contratos de fornecedores com normalização automática de custos mensais/anuais e alertas de vencimento.*
+
+---
+
 ## Funcionalidades
 
 - **Dashboard em Tempo Real:** Visão consolidada de avisos, recursos rápidos, recados recentes e indicadores operacionais atualizados via WebSockets.
